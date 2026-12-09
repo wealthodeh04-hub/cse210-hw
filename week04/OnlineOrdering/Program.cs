@@ -1,3 +1,9 @@
-        Console.WriteLine($"Total Price: ${order2.GetTotalCost():F2}");
+using System;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Hello World! This is the OnlineOrdering Project.");
     }
 }
